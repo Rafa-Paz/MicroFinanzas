@@ -3,6 +3,7 @@ using Scalar.AspNetCore;
 
 using Microfinanzas.API.BaseDeDatos;
 using Microfinanzas.API.Servicios.Calculadora;
+using Microfinanzas.API.Servicios.Prestamos;
 
 var builder = WebApplication.CreateBuilder(args);
 
@@ -16,7 +17,9 @@ builder.Services.AddOpenApi();
 builder.Services.AddDbContext<MicrofinanzasDbContext>(options =>
     options.UseSqlite(
         builder.Configuration.GetConnectionString("DefaultConnection")));
-        builder.Services.AddTransient<ICalculadoraFinancieraService, CalculadoraFinancieraService>();
+        
+builder.Services.AddTransient<ICalculadoraFinancieraService, CalculadoraFinancieraService>();
+builder.Services.AddTransient<IPrestamoService, PrestamoService>();
 
 var app = builder.Build();
 
