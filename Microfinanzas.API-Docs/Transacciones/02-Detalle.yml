@@ -1,0 +1,11 @@
+info:
+  name: Detalle Transacción
+  type: http
+  seq: 2
+http:
+  method: GET
+  url: "{{PATH_URL}}/transacciones/44444444-4444-4444-4444-444444444444"
+  auth: inherit
+settings:
+  encodeUrl: true
+  timeout: 0
