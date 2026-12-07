@@ -1,0 +1,11 @@
+info:
+  name: Tabla de Amortización
+  type: http
+  seq: 6
+http:
+  method: GET
+  url: "{{PATH_URL}}/prestamos/66666666-6666-6666-6666-666666666666/amortizacion"
+  auth: inherit
+settings:
+  encodeUrl: true
+  timeout: 0
