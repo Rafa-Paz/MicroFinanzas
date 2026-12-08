@@ -1,0 +1,11 @@
+info:
+  name: Eliminar Préstamo
+  type: http
+  seq: 5
+http:
+  method: DELETE
+  url: "{{PATH_URL}}/prestamos/66666666-6666-6666-6666-666666666666"
+  auth: inherit
+settings:
+  encodeUrl: true
+  timeout: 0

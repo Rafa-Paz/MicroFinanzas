@@ -1,0 +1,23 @@
+info:
+  name: Editar Préstamo
+  type: http
+  seq: 4
+http:
+  method: PUT
+  url: "{{PATH_URL}}/prestamos/66666666-6666-6666-6666-666666666666"
+  body:
+    type: json
+    data: |
+      {
+        "usuarioId": "11111111-1111-1111-1111-111111111111",
+        "montoPrincipal": 6500,
+        "tasaInteresAnual": 12,
+        "plazoMeses": 12,
+        "tipoInteres": "Compuesto",
+        "estado": "Activo",
+        "fechaInicio": "2026-01-15T12:00:00Z"
+      }
+  auth: inherit
+settings:
+  encodeUrl: true
+  timeout: 0
