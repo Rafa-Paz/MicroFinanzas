@@ -1,5 +1,6 @@
 using Microsoft.EntityFrameworkCore;
 using Scalar.AspNetCore;
+using Microfinanzas.API.Middlewares;
 
 using Microfinanzas.API.BaseDeDatos;
 using Microfinanzas.API.Servicios.Calculadora;
