@@ -1,0 +1,20 @@
+info:
+  name: Calcular Interés Simple
+  type: http
+  seq: 1
+http:
+  method: POST
+  url: "{{PATH_URL}}/calculadora/interes-simple"
+  body:
+    type: json
+    data: |
+      {
+        "montoPrincipal": 5000,
+        "tasaInteresAnual": 12,
+        "plazoMeses": 12,
+        "periodosCapitalizacionPorAnio": 12
+      }
+  auth: inherit
+settings:
+  encodeUrl: true
+  timeout: 0
