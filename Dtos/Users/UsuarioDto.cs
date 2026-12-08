@@ -8,5 +8,7 @@ namespace Microfinanzas.API.Dtos.Usuarios
         public string DNI { get; set; } = string.Empty;
         public string Correo { get; set; } = string.Empty;
         public decimal MetaIngresoMensual { get; set; }
+        public DateTime FechaCreacion { get; set; }
+        public DateTime? FechaActualizacion { get; set; }
     }
 }
