@@ -1,10 +1,14 @@
 using Microsoft.EntityFrameworkCore;
 using Scalar.AspNetCore;
 using Microfinanzas.API.Middlewares;
+using Microfinanzas.API.Servicios.Usuarios;
+using Microfinanzas.API.Servicios.Categorias;
 
 using Microfinanzas.API.BaseDeDatos;
 
 var builder = WebApplication.CreateBuilder(args);
+builder.Services.AddTransient<IUsuarioService, UsuarioService>();
+builder.Services.AddTransient<ICategoriaService, CategoriaService>();
 
 // Registrar controladores
 builder.Services.AddControllers();
