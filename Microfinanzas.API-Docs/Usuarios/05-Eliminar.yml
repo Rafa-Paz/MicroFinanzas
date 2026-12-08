@@ -1,0 +1,11 @@
+info:
+  name: Eliminar Usuario
+  type: http
+  seq: 5
+http:
+  method: DELETE
+  url: "{{PATH_URL}}/usuarios/{{USUARIO_ID}}"
+  auth: inherit
+settings:
+  encodeUrl: true
+  timeout: 0

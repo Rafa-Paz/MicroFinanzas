@@ -1,0 +1,19 @@
+info:
+  name: Editar Categoria
+  type: http
+  seq: 4
+http:
+  method: PUT
+  url: "{{PATH_URL}}/categorias/{{CATEGORIA_ID}}"
+  body:
+    type: json
+    data: |
+      {
+        "nombre": "Servicios informaticos",
+        "tipo": "Ingreso",
+        "descripcion": "Ingresos por servicios de informatica"
+      }
+  auth: inherit
+settings:
+  encodeUrl: true
+  timeout: 0

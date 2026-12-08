@@ -1,0 +1,11 @@
+name: Development
+variables:
+  - name: PATH_URL
+    value: http://localhost:5099/api
+    description: ""
+  - name: USUARIO_ID
+    value: b4d47161-990b-4016-abd9-f3ae7acc58cf
+    description: ""
+  - name: CATEGORIA_ID
+    value: 59ab5210-590b-44b3-8055-c0047ec7cb4a
+    description: ""

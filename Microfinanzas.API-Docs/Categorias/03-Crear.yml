@@ -1,0 +1,19 @@
+info:
+  name: Crear Categoria
+  type: http
+  seq: 3
+http:
+  method: POST
+  url: "{{PATH_URL}}/categorias"
+  body:
+    type: json
+    data: |
+      {
+        "nombre": "Servicios tecnicos",
+        "tipo": "Ingreso",
+        "descripcion": "Ingresos por servicios tecnicos"
+      }
+  auth: inherit
+settings:
+  encodeUrl: true
+  timeout: 0

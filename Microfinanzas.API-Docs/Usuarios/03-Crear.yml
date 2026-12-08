@@ -1,0 +1,21 @@
+info:
+  name: Crear Usuario
+  type: http
+  seq: 3
+http:
+  method: POST
+  url: "{{PATH_URL}}/usuarios"
+  body:
+    type: json
+    data: |
+      {
+        "nombres": "Carlos",
+        "apellidos": "Martinez",
+        "dni": "0000000000002",
+        "correo": "carlos@example.com",
+        "metaIngresoMensual": 15000
+      }
+  auth: inherit
+settings:
+  encodeUrl: true
+  timeout: 0
