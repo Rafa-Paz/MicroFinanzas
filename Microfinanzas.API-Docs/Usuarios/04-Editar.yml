@@ -1,0 +1,21 @@
+info:
+  name: Editar Usuario
+  type: http
+  seq: 4
+http:
+  method: PUT
+  url: "{{PATH_URL}}/usuarios/{{USUARIO_ID}}"
+  body:
+    type: json
+    data: |
+      {
+        "nombres": "Carlos",
+        "apellidos": "Martinez",
+        "dni": "0000000000002",
+        "correo": "carlos@example.com",
+        "metaIngresoMensual": 18000
+      }
+  auth: inherit
+settings:
+  encodeUrl: true
+  timeout: 0

@@ -1,0 +1,11 @@
+info:
+  name: Eliminar Transacción
+  type: http
+  seq: 5
+http:
+  method: DELETE
+  url: "{{PATH_URL}}/transacciones/44444444-4444-4444-4444-444444444444"
+  auth: inherit
+settings:
+  encodeUrl: true
+  timeout: 0
